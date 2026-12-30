@@ -1,0 +1,5 @@
+# Count the current app and engine in GitHub's language breakdown.
+legacy/pyqt/** linguist-detectable=false
+*.excalidraw linguist-language=JSON
+*.png binary
+*.gif binary

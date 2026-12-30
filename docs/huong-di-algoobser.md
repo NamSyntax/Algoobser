@@ -1,6 +1,6 @@
 # Algoobser v2 · Học cách tìm lỗi thuật toán từ một lần chạy
 
-**Đề xuất để thử nghiệm** · Mốc khảo sát [`72c73e6`](https://github.com/NamSyntax/Algoobser/tree/72c73e6a11eb77e9d6afee57fa77608d24a26eaf) · Chưa thay đổi ứng dụng.
+**Đề xuất để thử nghiệm** · Mốc khảo sát [`72c73e6`](https://github.com/NamSyntax/Algoobser/tree/72c73e6a11eb77e9d6afee57fa77608d24a26eaf) · Tài liệu khảo sát trước khi chuyển sang Rust. Xem [kiến trúc hiện tại](architecture.md).
 
 **Quyết định đề xuất** — Làm một phòng thực hành thuật toán trên web. Viết lõi thuật toán và kiểm tra tính đúng bằng Rust, biên dịch sang WebAssembly. Mở đầu bằng một bài tìm lỗi trong bước phân hoạch của Quick Sort. Người học có thể gửi cho bạn mình một đường dẫn dừng ở đúng bước đang tranh luận.
 
@@ -125,7 +125,7 @@ Ban đầu giới hạn bài tương tác ở 2–32 phần tử, có giới h�
 <details>
 <summary>Phụ lục · Chạy lại phép thử trên commit 72c73e6</summary>
 
-Chạy từ thư mục gốc trong Bash với môi trường đã cài `requirements.txt`. Phần đầu gọi trực tiếp code dự án, bỏ qua trang nhập. Phần sau là mô hình độc lập của bài tập, chỉ thực hiện một lần phân hoạch. Kết quả mong đợi lần lượt là 3.279 ca đúng cho mỗi canvas, 3.276 ca phân hoạch và 1.092 ca phát hiện cận sai.
+Chạy trong thư mục `legacy/pyqt` bằng Bash với môi trường đã cài `requirements.txt`. Phần đầu gọi trực tiếp code dự án, bỏ qua trang nhập. Phần sau là mô hình độc lập của bài tập, chỉ thực hiện một lần phân hoạch. Kết quả mong đợi lần lượt là 3.279 ca đúng cho mỗi canvas, 3.276 ca phân hoạch và 1.092 ca phát hiện cận sai.
 
 ```bash
 QT_QPA_PLATFORM=offscreen python3 -B - <<'PY'
