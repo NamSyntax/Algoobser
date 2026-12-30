@@ -4,5 +4,8 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 export default defineConfig({
   base: './',
   plugins: [svelte()],
-  build: { target: 'es2022' },
+  build: {
+    target: 'es2022',
+    license: { fileName: 'THIRD-PARTY.md' },
+  },
 })
