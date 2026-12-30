@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#5b41e5" />
+    <meta name="description" content="Khám phá 30 thuật toán với hình vẽ, mã Rust và dữ liệu thay đổi theo từng bước." />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml">
+    <title>Algoobser · Thư viện thuật toán</title>
+    <script>
+      let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      try { theme = localStorage.getItem('ao:theme') || theme } catch {}
+      document.documentElement.dataset.theme = theme
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

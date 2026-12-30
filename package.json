@@ -1,0 +1,39 @@
+{
+  "name": "algoobser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "wasm": "node scripts/wasm.mjs",
+    "dev": "pnpm wasm && vite apps/web",
+    "dev:ui": "vite apps/web",
+    "build": "pnpm wasm && pnpm build:ui",
+    "build:ui": "vite build apps/web",
+    "check": "svelte-check --workspace apps/web --tsconfig ./tsconfig.json",
+    "preview": "vite preview apps/web",
+    "test": "cargo test --workspace --locked && node --test tests/*.test.mjs",
+    "e2e": "playwright test",
+    "verify": "cargo fmt --all -- --check && cargo clippy --all-targets --workspace --locked -- -D warnings && pnpm fmt:check && pnpm build && pnpm check && pnpm test && pnpm e2e",
+    "fmt": "prettier --write apps/web/src scripts tests playwright.config.ts apps/web/vite.config.ts",
+    "fmt:check": "prettier --check apps/web/src scripts tests playwright.config.ts apps/web/vite.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "6.0.1",
+    "@lucide/svelte": "1.96.0",
+    "svelte": "5.63.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@sveltejs/ts-content-mapper": "0.2.2",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte-check": "4.8.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
